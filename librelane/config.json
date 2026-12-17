@@ -1,0 +1,8 @@
+{
+    "DESIGN_NAME": "pwm_channel_gate",
+    "VERILOG_FILES": ["dir::src/pwm_channel_gate.v"],
+    "CLOCK_PORT": null,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [0, 0, 100, 100],
+    "PNR_SDC_FILE": null
+}

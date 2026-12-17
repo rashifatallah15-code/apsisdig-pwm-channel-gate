@@ -1,0 +1,11 @@
+runs/
+librelane-env/
+db/
+incremental_db/
+output_files/
+simulation/
+work/
+*.vcd
+*.wlf
+*.qws
+*.bak
